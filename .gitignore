@@ -1,0 +1,62 @@
+# Python-generated files
+__pycache__/
+.pytest_cache/
+*.py[oc]
+*.bak*
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.pth
+.ruff_cache
+wandb/
+logs/
+*.csv
+.vscode
+
+.python-version
+pyproject.toml
+uv.lock
+
+.DS_Store
+
+checkpoints/
+notebooks/
+results/
+eval_results*/
+*.arrow
+/shards/*
+*.png
+plots*/
+
+# Local study notes / reading docs
+/DATA_FLOW.md
+/GENERATE_PY_DETAILED_EXPLANATION.md
+/MODELS_MLLM_STRUCTURE_AND_TENSOR_FLOW.md
+/PROJECT_STRUCTURE.md
+/RECOMMENDED_READING_ORDER.md
+/RUNNING_NANOVLM_GUIDE.md
+/TRAIN_PY_5MIN_READ.md
+/TRAIN_PY_DETAILED_EXPLANATION.md
+/run.md
+/train_nanoVLM.ipynb
+
+# Local evaluation logs / scratch files
+/lmm_results.txt
+/lost.txt
+/eval.slurm
+
+# Vendored external evaluation repo; install lmms-eval separately instead.
+/lmm-eval/
+
+# RL generated datasets, images, predictions, and benchmark outputs
+/rl_mmstar/public_vqa_rl_*.jsonl
+/rl_mmstar/*_preds.jsonl
+/rl_mmstar/mmstar_after_*.txt
+/rl_mmstar/mmstar_base_rerun.txt
+
+# Local data/checkpoint artifacts
+/data_rl/
